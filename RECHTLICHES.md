@@ -16,7 +16,7 @@ Das Impressum der Schule und diese Datenschutztexte gelten **nur für Seiten, di
 >
 > Vertreten durch den Schulleiter Achim Kaschub
 
-Der Schulname steht nur im Impressum (STANDARDS.md, Abschnitt 2). Gültige E-Mail-Adresse der Schule: 505@schulverwaltung.bremen.de (nicht 505@schule.bremen.de).
+Der Schulname steht nur im Impressum (STANDARDS.md, Abschnitt 2). Gültige E-Mail-Adresse der Schule: 505@schulverwaltung.bremen.de (nicht 505@schulverwaltung.bremen.de).
 
 ## 2. Datenschutz im Seitenfuß (jede Seite)
 
